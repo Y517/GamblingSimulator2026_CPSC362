@@ -3,6 +3,7 @@
 **Lucky Lounge** is a single-player desktop gambling simulator built with Python and `tkinter`. Designed as an educational tool to demonstrate **probability, odds, expected value (EV), and house edge**, the application gives players a starting virtual balance of **$1,000.00** to test their luck across three animated mini-games with distinct mathematical profiles.
 
 Documentation Confluence: csu-team-yejdl7yi.atlassian.net/wiki/spaces/SD/overview?homepageId=65876
+
 Youtube Video: https://youtu.be/qh_qt3h1NwE
 
 
